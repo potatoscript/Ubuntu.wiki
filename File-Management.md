@@ -1,4 +1,4 @@
-# **📁 Ubuntu File Management – A Complete Guide**  
+# **📁 Ubuntu File Management**  
 Managing files and directories is a fundamental skill in Ubuntu. This guide provides a **detailed, step-by-step** explanation of **all essential file management commands**, ensuring you understand how to create, delete, move, copy, search, and edit files effectively.  
 
 ---
